@@ -1,0 +1,27 @@
+Vercel 部署檢查清單
+====================
+
+□ 第一步：GitHub 準備
+  □ 已在 GitHub 創建新倉庫
+  □ 記下倉庫名稱和用戶名
+
+□ 第二步：上傳代碼到 GitHub
+  □ 已初始化 git（git init）
+  □ 已添加所有文件（git add .）
+  □ 已提交（git commit）
+  □ 已連接遠端倉庫（git remote add origin）
+  □ 已推送到 GitHub（git push）
+
+□ 第三步：Vercel 部署
+  □ 已在 Vercel 註冊/登入（使用 GitHub）
+  □ 已授權 Vercel 訪問 GitHub
+  □ 已選擇您的倉庫
+  □ 已點擊 Deploy
+  □ 構建成功
+
+□ 完成
+  □ 獲得網址
+  □ 可以訪問網站
+
+提示：如果遇到問題，請查看 VERCEL_DEPLOY_GUIDE.md 獲取詳細說明
+
